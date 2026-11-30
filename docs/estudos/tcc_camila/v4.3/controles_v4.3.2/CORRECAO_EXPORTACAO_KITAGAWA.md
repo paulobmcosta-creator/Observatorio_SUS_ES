@@ -1,0 +1,7 @@
+# Correção da exportação por faixa etária de Kitagawa
+
+Na v4.2, o laço de exportação de KITAGAWA_ESTRATOS.csv atribuía o vetor inteiro de 17 idades à contribuição da iteração. Cada par de componentes foi associado a todas as faixas. O arquivo histórico contém 867 linhas em 51 chaves de contraste e idade, com 17 linhas em cada chave.
+
+O parâmetro --kitagawa-v432 de modelos.R seleciona a idade da mesma iteração dos componentes. A exportação revisada tem 51 chaves únicas. A auditoria verificou que cada par de valores por contraste corresponde a um par do arquivo histórico com a multiplicidade de 17 repetições. O código Python recalculou as 51 contribuições de composição e taxas a partir de óbitos e populações estratificados. Conferiu as duas componentes e a diferença total nos três contrastes.
+
+RESULTADOS_MODELOS.csv, os diagnósticos, as sensibilidades e as figuras coincidiram byte a byte com a edição certificada. Nenhum coeficiente, intervalo ou valor-p foi alterado. O arquivo histórico completo permanece na auditoria v4.2. A execução de reprodução histórica da v4.3 conserva a exportação histórica quando chamada com o argumento único original. Use a [exportação revisada](../../../../../resultados_publicos/tcc_camila/analises_estatisticas_v4.2/KITAGAWA_ESTRATOS_v4.3.2.csv) para consultas por idade e a [contraprova](../../../../../resultados_publicos/tcc_camila/analises_estatisticas_v4.2/CONTRAPROVA_KITAGAWA_ESTRATOS.csv) para verificar a associação.

@@ -1,0 +1,22 @@
+{
+  "custodia": "../custodia",
+  "checkpoint_v42": "../custodia/mandato-v4.2/CP02",
+  "agregados_oferta": "../releitura-assistencial/etapa1",
+  "historico_sigtap": "../releitura-assistencial/historico",
+  "estoques_regionais": "../releitura-assistencial/etapa1/estoques_regionais.csv.gz",
+  "reposicao_lt": "../releitura-assistencial/reposicao-lt/202412",
+  "academico_anterior": "../custodia/mandato-v3.3.1/ENTREGA_TCC_CAMILA_2014_2024_v3.3.1",
+  "catalogo_v321": "../custodia/mandato-v3.2.1/ENTREGA_TCC_CAMILA_2014_2024_v3.2.1/00_LEIA_PRIMEIRO/inventario_produtos.csv",
+  "ambiente_malhas": "../custodia/mandato-v3.2",
+  "manifesto_fontes": "../auditoria-v43/CP02/MANIFESTO_FONTES_HISTORICAS_PRIVADO.csv",
+  "edicao_operacional": "../custodia/mandato-v3.4",
+  "edicao_v34": "../custodia/mandato-v3.4",
+  "academico_v34": "../custodia/mandato-v3.4/ENTREGA_TCC_CAMILA_2014_2024_v3.4",
+  "estratos_i50": "../custodia/mandato-v4.2/CP02/SIM",
+  "estabilidade_municipal": "../custodia/mandato-v4.2/CP02/V33/checkpoint-B/estabilidade_municipal.csv.gz",
+  "municipios_cnes_zip": "../custodia/mandato-v3.2/fontes/TAB_CNES.zip",
+  "referencia_sih": "../custodia/mandato-v3.3.1/ENTREGA_TCC_CAMILA_2014_2024_v3.3.1/02_TABELAS/fluxos/T28.csv.gz",
+  "quadro_denominadores": "../custodia/mandato-v3.4.1/referencias/Quadro_Denominadores_CNES_SIA_SIH_2024.csv",
+  "nota_referencia": "../custodia/mandato-v3.4.1/referencias/Nota_Analitica_Cadastro_Producao_Cardiovascular_ES_2024.md",
+  "mandato_referencia": "../custodia/mandato-v3.4.1/referencias/Mandato_Complementar_v3.4.1_CNES_SIA_SIH_Venn_UpSet.md"
+}

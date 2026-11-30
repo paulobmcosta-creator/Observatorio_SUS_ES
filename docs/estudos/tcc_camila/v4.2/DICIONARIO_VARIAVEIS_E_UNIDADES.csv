@@ -1,0 +1,7 @@
+sistema,produto,numerador,denominador,relogio,idade,padronizacao
+SIM,B02,óbito não fetal de residente; CID final I00–I99,habitantes de mesmo território/sexo/idade,ocorrência anual,quinquênios até 80+,Censo Brasil 2022; 2010 para sensibilidade
+SIH,T30,AIH principal de residente; diagnóstico principal I00–I99,habitantes do mesmo estrato,processamento anual,quinquênios até 80+,Censo Brasil 2022; 2010 para sensibilidade
+FLUXO,T28/T31,AIH principal; origem e atendimento,AIHs de residentes para evasão; atendimento para atração,processamento anual,todas,nenhuma
+PA,T22,quantidade aprovada no prestador; procedimentos elegíveis,população do território só para densidade,produção anual/janela homologada,não aplicável,nenhuma
+CNES,T23,estoques cadastrados e médias,população do território só para densidade,competência cadastral,não aplicável,nenhuma
+SIM-I50,B03,declarações por causa original/final/menção,definição do conceito e cobertura,ano de ocorrência,todas,confronto documental; nenhuma nova regressão
