@@ -260,3 +260,10 @@ O registro cumulativo preserva as decisões anteriores. O manual e o roteiro da 
 ## Candidata v3.5.1
 
 A coordenação incluiu os 318 resultados originais, com os 13 arquivos detalhados e seus suplementos. O inventário integral e os critérios de interpretação constam em [Resultados completos](RESULTADOS_COMPLETOS.md). O manifesto de 17 arquivos conserva sua função na reprodução selecionada. A decisão de divulgação preserva a atribuição das fontes e a distinção entre autoria técnica e acadêmica.
+
+## 2026-11-30 — Consolidação científica e estatística v4.2
+
+- **Validação**. Foram relidas as 11 edições SIM e as 132 competências do SIH/RD, CNES, PA e SIGTAP utilizadas no estudo. As tabelas reconstruídas com evidências aceitas preservam as definições homologadas e as séries públicas de referência. O resíduo estadual de residência mantém tratamento separado.
+- **Decisão técnica**. Conservam-se Censo 2022 como padrão principal, Censo 2010 em sensibilidade, faixa terminal 80+, estratificação por sexo e idade e as quatro regiões do PDR/ES 2024. A divergência documental do SIM 2024 e o mecanismo explicativo da ruptura de I50 seguem sob investigação.
+- **Consequência metodológica**. A experimentação estatística passa a ter procedimentos, pressupostos, diagnósticos e contraprova rastreáveis. Suas estimativas e a proposta de seleção acadêmica aguardam deliberação. AIH, óbito, capacidade cadastrada e quantidade de produção observada conservam unidades próprias.
+- **Incorporação ao manuscrito**. A revisão futura deve explicitar janelas de movimento e produção, os denominadores de fluxo e os comparadores territoriais. A definição da narrativa e das análises incorporadas permanece na etapa acadêmica. Consulte a [documentação v4.2](v4.2/README.md).

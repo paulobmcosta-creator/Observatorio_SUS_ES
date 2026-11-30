@@ -21,3 +21,7 @@ As [decisões de 21/11/2026](DECISOES_ORIENTADOR_2026-11-21.md) confirmam a **Re
 ## Relações científicas e auditoria das populações-padrão
 
 A [organização v4.0 dos resultados](v4.0/README.md) vincula as tabelas, figuras e bases aos produtos e às perguntas científicas. Inclui a auditoria das taxas por idade e cópias de apresentação com identificação metodológica revista.
+
+## Consolidação científica e estatística v4.2
+
+A [edição v4.2](v4.2/README.md) documenta a revisão de vínculos e os métodos estatísticos avaliados. As análises adicionais permanecem exploratórias até deliberação acadêmica.
