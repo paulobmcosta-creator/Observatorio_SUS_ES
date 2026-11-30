@@ -17,3 +17,7 @@ O [guia de leitura da Camila](GUIA_ACADEMICO_CAMILA_2026.md) e a [matriz de perg
 ## Decisões metodológicas atuais
 
 As [decisões de 21/11/2026](DECISOES_ORIENTADOR_2026-11-21.md) confirmam a **Região Norte** como território focal entre as quatro Regiões de Saúde e o **Censo Brasil 2022** como padrão etário principal, com 2010 para sensibilidade. A decisão sobre execução de **Prais–Winsten** permanece adiada. O manuscrito original não foi alterado.
+
+## Relações científicas e auditoria das populações-padrão
+
+A [organização v4.0 dos resultados](v4.0/README.md) vincula as tabelas, figuras e bases aos produtos e às perguntas científicas. Inclui a auditoria das taxas por idade e cópias de apresentação com identificação metodológica revista.

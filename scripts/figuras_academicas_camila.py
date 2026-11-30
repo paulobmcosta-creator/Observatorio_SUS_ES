@@ -24,14 +24,17 @@ def iniciar():
 
 def finalizar(fig, arquivo, titulo, unidade, fonte, nota, referencia=None):
     if referencia:
+        codigo = referencia.get("codigo", arquivo.stem)
+        tabela = referencia.get("tabela", arquivo.stem + ".csv")
+        edicao = referencia.get("edicao", "v3.2.1")
         fig.set_size_inches(11, 7.4)
-        fig.text(0.085, 0.974, f"{arquivo.stem}   ·   {referencia['periodo']}   ·   {referencia['territorio']}",
+        fig.text(0.085, 0.974, f"{codigo}   ·   {referencia['periodo']}   ·   {referencia['territorio']}",
                  fontsize=10, weight="bold", color="#385b66")
         fig.suptitle(titulo, x=0.085, y=0.942, ha="left", fontsize=15, weight="semibold", color="#16384a")
         fig.text(0.085, 0.867, unidade, color="#385b66")
         rodape = "\n".join(textwrap.wrap(f"Fonte: {fonte}. {nota}", 115))
         fig.text(0.085, 0.071, rodape, fontsize=8, color="#384a54", va="bottom")
-        fig.text(0.085, 0.028, f"{referencia['status']}  ·  Tabela {arquivo.stem}.csv  ·  Observatório SUS-ES / TCC Camila v3.2.1",
+        fig.text(0.085, 0.028, f"{referencia['status']}  ·  Tabela {tabela}  ·  Observatório SUS-ES / TCC Camila {edicao}",
                  fontsize=8, color="#384a54")
         fig.subplots_adjust(left=0.10, right=0.95, top=0.80, bottom=0.36)
     else:
