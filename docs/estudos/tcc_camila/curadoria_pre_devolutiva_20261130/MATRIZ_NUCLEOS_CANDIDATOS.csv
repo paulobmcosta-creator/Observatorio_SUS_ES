@@ -1,0 +1,24 @@
+nucleo;objetivos;familia;pergunta;produtos;prioridade
+N01;OE1;S01;Mortalidade estadual 2014-2024;BASE-F01;PRIORITARIO
+N02;OE1+OE5;S01;Mortalidade prematura nas quatro regioes;BASE-F02;PRIORITARIO
+N03;OE1;S01;Mortalidade por sexo e idade;BASE-F03|BASE-F04|BASE-F05;PRIORITARIO
+N04;OE1;S01;Grupos de causas cardiovasculares;BASE-F24|BASE-B01;PRIORITARIO
+N05;OE1;S02;I50 causa original versus final e mencoes;BASE-F06|BASE-B03|BASE-T27;PRIORITARIO
+N06;OE1+OE5;S03;Heterogeneidade municipal;BASE-M01|BASE-T08|BASE-T26;CONDICIONADO
+N07;OE1+OE5;H01;AIHs por residencia e grupos diagnosticos;BASE-F07|BASE-F31|BASE-T24;PRIORITARIO
+N08;OE1;H01;AIHs por sexo idade residencia e atendimento;BASE-F08|BASE-F09|BASE-F30;CONDICIONADO
+N09;OE2;A01;Producao cardiovascular por modalidade;BASE-F26|BASE-T22;PRIORITARIO
+N10;OE2;A01;Procedimentos por codigo e alta complexidade;BASE-F27|BASE-T21;PRIORITARIO
+N11;OE2+OE5;A01;Densidade territorial da producao;BASE-F28|BASE-M03;PRIORITARIO
+N12;OE2;A02;Sensibilidade da janela SIA PA 2024;V34-GRAF-acrescimos_2024|GITHUB-FIG-janelas_pa;CONDICIONADO
+N13;OE3;C01;Recursos cadastrados media versus dezembro;BASE-F29|BASE-T23;PRIORITARIO
+N14;OE3+OE5;C01;Densidade e leitos regionais;BASE-F34|BASE-M02;PRIORITARIO
+N15;OE3+OE6;C02;Servicos registrados versus producao observada;BASE-F11|BASE-F23|GITHUB-FIG-serie_sr116;PRIORITARIO
+N16;OE4;FL01;Fluxos hospitalares dentro do Espirito Santo;BASE-F25|BASE-F33|BASE-T28;PRIORITARIO
+N17;OE4;FL01;Fluxos interestaduais de evasao e atracao;BASE-F10|BASE-M04;PRIORITARIO
+N18;OE4;FL02;Fluxos ambulatoriais com residencia identificavel;V34-SIA-OD_regional|V34-GRAF-representatividade_residencia;CONDICIONADO
+N19;OE5;I01;Regiao Norte e comparador territorial estrito;BASE-F32|BASE-T20|BASE-T29;PRIORITARIO
+N20;OE5+OE1;S01+I01;Kitagawa e contrastes de taxas;X42-KITAGAWA|X42-DSR-SIM|X42-DSR-SIH;CONDICIONADO
+N21;OE6;I01;Matriz integradora entre carga e atencao;BASE-T29|BASE-T20;PRIORITARIO
+N22;OE6;I02;Cadastro servico e producao em estabelecimentos;V341-V01|V341-V02|V341-T02;PRIORITARIO
+N23;OE6;I02;Simultaneidade mensal e persistencia;V341-V03|V341-DADOS-intersecoes_mensais|V341-DADOS-duracao_no_ano;CONDICIONADO
