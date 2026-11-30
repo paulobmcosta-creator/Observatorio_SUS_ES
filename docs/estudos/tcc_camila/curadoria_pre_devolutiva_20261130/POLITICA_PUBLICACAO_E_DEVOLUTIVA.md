@@ -22,3 +22,7 @@ Versoes cientificas publicaveis de parecer e matriz de selecao. Sao documentos *
 - Resultados experimentais completos ainda nao homologados, incluindo a selecao academica privada.
 
 Antes de eventual divulgacao integral, realizar revisao de direitos, identificacao indireta, autoria, atribuicoes e autorizacao institucional. A PR 83 permanece em rascunho. Sem merge ou alteracoes da branch principal.
+
+## Complemento v4.3.2
+
+Os resultados experimentais agregados revisados têm uma edição pública com diagnóstico e rastreabilidade. A custódia preserva o conjunto integral de insumos, relatórios internos e seleção acadêmica. A divulgação das tabelas agregadas mantém o status exploratório. Consulte a [área estatística](../../../../resultados_publicos/tcc_camila/analises_estatisticas_v4.2/README.md).

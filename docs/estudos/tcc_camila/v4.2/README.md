@@ -7,7 +7,7 @@ Esta edição documenta a reconstrução de indicadores desde os originais ofici
 - [Catálogo da edição homologada](../INDICE_318.md). Os 318 arquivos continuam disponíveis nos caminhos da edição de referência.
 - [Relações científicas](RELACOES_PRODUTOS.csv). Cada linha identifica produtos, vínculo, fonte, método, verificação e escopo da evidência. A matriz contém 289 relações, das quais 287 foram confirmadas e duas classificadas como prováveis.
 - [Revisão dos 37 agrupamentos](REVISAO_37.csv) e [três vínculos verificados](RELACOES_PENDENTES_REVISADAS.csv). Os confrontos verificaram a série de fluxos a partir de T29, os totais de produção municipal agregados em região e a passagem de uma matriz ambulatorial municipal para a regional.
-- [Subfamílias de I02](I02_SUBFAMILIAS.csv). Os quatro recortes organizam 46 produtos do objetivo de internações sem alterar sua unidade de contagem.
+- [Subfamílias de I02](I02_SUBFAMILIAS.csv). Os quatro recortes organizam 46 produtos sobre integração CNES–SIA/PA–SIH, com denominadores cadastrais, interseções de serviço e produção, simultaneidade, persistência temporal e distribuição territorial.
 
 ## Confronto desde as fontes oficiais
 
@@ -24,7 +24,8 @@ Execute no diretório raiz e use um destino de trabalho fora do checkout. O ambi
 
 ~~~
 python scripts/estudos/tcc_camila/v42/preparar_insumos.py --saida /caminho/experimento-v42
-Rscript --vanilla scripts/estudos/tcc_camila/v42/modelos.R /caminho/experimento-v42
+Rscript --vanilla scripts/estudos/tcc_camila/v42/modelos.R /caminho/experimento-v42 --kitagawa-v432
 ~~~
 
 A execução produz a matriz de viabilidade, entradas estratificadas, estimativas experimentais e diagnósticos. Os intervalos e testes permanecem condicionais aos pressupostos documentados. As tendências anuais usam 11 observações. A regressão segmentada em grade é exploratória. Joinpoint confirmatório e inferência causal foram classificados fora do escopo demonstrado.
+Consulte [resultados, diagnósticos e contraprovas](../../../../resultados_publicos/tcc_camila/analises_estatisticas_v4.2/README.md). O parâmetro documentado aplica a correção por faixa de Kitagawa ao exportar o detalhamento.

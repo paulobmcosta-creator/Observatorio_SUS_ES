@@ -1,0 +1,11 @@
+indicador,unidade,n,anos,territorio,sexo,ausentes,zeros,menor_5,minimo,maximo,exposicao_ausente,exposicao_nao_positiva
+SIM_G0,estrato região–ano–idade,748,11,quatro regiões disjuntas,T,0,72,223,0,1569,0,0
+SIM_G0_sexo,estrato região–ano–idade–sexo,1496,11,quatro regiões disjuntas,1/2,0,243,563,0,918,0,0
+SIH_G0,estrato região–ano–idade,748,11,quatro regiões disjuntas,T,0,0,2,4,2438,0,0
+sih_direta_2022,uma série anual por território,11,11,ES,T,0,0,0,631.0531661315778,782.1145267473325,0,0
+sim_direta_2022,uma série anual por território,11,11,ES,T,0,0,0,182.33447248228163,214.46919257703524,0,0
+sim_prematura_direta_2022,uma série anual por território,11,11,ES,T,0,0,0,133.054887894122,153.76899580389522,0,0
+sih_direta_2022,uma série anual por território,11,11,Norte,T,0,0,0,755.0840067656014,1052.0877082227564,0,0
+sim_direta_2022,uma série anual por território,11,11,Norte,T,0,0,0,190.8121188920416,225.59067822112905,0,0
+sim_prematura_direta_2022,uma série anual por território,11,11,Norte,T,0,0,0,134.26776192840725,173.54595295988796,0,0
+fluxos,"séries regionais, dependência conjunta",44,11,quatro regiões,T,0,0,0,2730,16910,0,0

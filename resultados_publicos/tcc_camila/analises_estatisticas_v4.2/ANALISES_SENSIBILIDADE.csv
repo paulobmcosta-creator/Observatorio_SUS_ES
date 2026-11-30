@@ -1,0 +1,106 @@
+"id","cenario","medida","valor"
+"SIM-T-Poisson","sem 2020–2021","variação percentual anual condicional",-1.38306657476099
+"SIM-T-Quasi-Poisson","sem 2020–2021","variação percentual anual condicional",-1.38306657476099
+"SIM-T-Binomial negativa","sem 2020–2021","variação percentual anual condicional",-1.3194584567555
+"SIM-sexo-Poisson","sem 2020–2021","variação percentual anual condicional",-1.37956801572571
+"SIM-sexo-Quasi-Poisson","sem 2020–2021","variação percentual anual condicional",-1.37956801572571
+"SIM-sexo-Binomial negativa","sem 2020–2021","variação percentual anual condicional",-1.27801085132473
+"SIH-T-Poisson","sem 2020–2021","variação percentual anual condicional",-0.128294147828242
+"SIH-T-Quasi-Poisson","sem 2020–2021","variação percentual anual condicional",-0.128294147828242
+"SIH-T-Binomial negativa","sem 2020–2021","variação percentual anual condicional",0.386302164851625
+"ES-sim_direta_2022","sem 2020–2021","Theil–Sen",-2.71126591674413
+"ES-sim_direta_2022","sem 2020–2021","Linear",-2.81674945195348
+"ES-sim_direta_2022","omissão de um ano; mínimo","Theil–Sen",-3.57052445497262
+"ES-sim_direta_2022","omissão de um ano; máximo","Theil–Sen",-2.75615929580439
+"ES-sim_direta_2022","sem 2014","nó segmentado",2020
+"ES-sim_direta_2022","sem 2015","nó segmentado",
+"ES-sim_direta_2022","sem 2016","nó segmentado",
+"ES-sim_direta_2022","sem 2017","nó segmentado",2020
+"ES-sim_direta_2022","sem 2018","nó segmentado",
+"ES-sim_direta_2022","sem 2019","nó segmentado",2020
+"ES-sim_direta_2022","sem 2020","nó segmentado",
+"ES-sim_direta_2022","sem 2021","nó segmentado",
+"ES-sim_direta_2022","sem 2022","nó segmentado",2020
+"ES-sim_direta_2022","sem 2023","nó segmentado",2020
+"ES-sim_direta_2022","sem 2024","nó segmentado",
+"ES-sim_direta_2022","sem 2020–2021","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2020–2021","Theil–Sen",-1.94473505280451
+"ES-sim_prematura_direta_2022","sem 2020–2021","Linear",-2.05285023408887
+"ES-sim_prematura_direta_2022","omissão de um ano; mínimo","Theil–Sen",-2.15260593992515
+"ES-sim_prematura_direta_2022","omissão de um ano; máximo","Theil–Sen",-1.85084087498539
+"ES-sim_prematura_direta_2022","sem 2014","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2015","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2016","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2017","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2018","nó segmentado",2017
+"ES-sim_prematura_direta_2022","sem 2019","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2020","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2021","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2022","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2023","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2024","nó segmentado",
+"ES-sim_prematura_direta_2022","sem 2020–2021","nó segmentado",
+"ES-sih_direta_2022","sem 2020–2021","Theil–Sen",-2.24292848427821
+"ES-sih_direta_2022","sem 2020–2021","Linear",-1.73367903620211
+"ES-sih_direta_2022","omissão de um ano; mínimo","Theil–Sen",-3.49053921875225
+"ES-sih_direta_2022","omissão de um ano; máximo","Theil–Sen",-0.609641972572282
+"ES-sih_direta_2022","sem 2014","nó segmentado",2020
+"ES-sih_direta_2022","sem 2015","nó segmentado",2020
+"ES-sih_direta_2022","sem 2016","nó segmentado",2020
+"ES-sih_direta_2022","sem 2017","nó segmentado",2020
+"ES-sih_direta_2022","sem 2018","nó segmentado",2020
+"ES-sih_direta_2022","sem 2019","nó segmentado",2020
+"ES-sih_direta_2022","sem 2020","nó segmentado",2019
+"ES-sih_direta_2022","sem 2021","nó segmentado",2020
+"ES-sih_direta_2022","sem 2022","nó segmentado",2020
+"ES-sih_direta_2022","sem 2023","nó segmentado",2020
+"ES-sih_direta_2022","sem 2024","nó segmentado",2020
+"ES-sih_direta_2022","sem 2020–2021","nó segmentado",2019
+"Norte-sim_direta_2022","sem 2020–2021","Theil–Sen",-0.623464532693647
+"Norte-sim_direta_2022","sem 2020–2021","Linear",-0.52674533946342
+"Norte-sim_direta_2022","omissão de um ano; mínimo","Theil–Sen",-1.7877065696524
+"Norte-sim_direta_2022","omissão de um ano; máximo","Theil–Sen",-0.253591227016021
+"Norte-sim_direta_2022","sem 2014","nó segmentado",2018
+"Norte-sim_direta_2022","sem 2015","nó segmentado",2021
+"Norte-sim_direta_2022","sem 2016","nó segmentado",2020
+"Norte-sim_direta_2022","sem 2017","nó segmentado",2018
+"Norte-sim_direta_2022","sem 2018","nó segmentado",2021
+"Norte-sim_direta_2022","sem 2019","nó segmentado",2020
+"Norte-sim_direta_2022","sem 2020","nó segmentado",2021
+"Norte-sim_direta_2022","sem 2021","nó segmentado",2018
+"Norte-sim_direta_2022","sem 2022","nó segmentado",2020
+"Norte-sim_direta_2022","sem 2023","nó segmentado",2020
+"Norte-sim_direta_2022","sem 2024","nó segmentado",
+"Norte-sim_direta_2022","sem 2020–2021","nó segmentado",
+"Norte-sim_prematura_direta_2022","sem 2020–2021","Theil–Sen",-1.29329901359824
+"Norte-sim_prematura_direta_2022","sem 2020–2021","Linear",-0.74997353171139
+"Norte-sim_prematura_direta_2022","omissão de um ano; mínimo","Theil–Sen",-1.86567976662204
+"Norte-sim_prematura_direta_2022","omissão de um ano; máximo","Theil–Sen",0.34804442087966
+"Norte-sim_prematura_direta_2022","sem 2014","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2015","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2016","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2017","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2018","nó segmentado",
+"Norte-sim_prematura_direta_2022","sem 2019","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2020","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2021","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2022","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2023","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2024","nó segmentado",2018
+"Norte-sim_prematura_direta_2022","sem 2020–2021","nó segmentado",2018
+"Norte-sih_direta_2022","sem 2020–2021","Theil–Sen",6.37660389484426
+"Norte-sih_direta_2022","sem 2020–2021","Linear",6.41614627510201
+"Norte-sih_direta_2022","omissão de um ano; mínimo","Theil–Sen",6.60084077816096
+"Norte-sih_direta_2022","omissão de um ano; máximo","Theil–Sen",13.5633835030613
+"Norte-sih_direta_2022","sem 2014","nó segmentado",
+"Norte-sih_direta_2022","sem 2015","nó segmentado",
+"Norte-sih_direta_2022","sem 2016","nó segmentado",
+"Norte-sih_direta_2022","sem 2017","nó segmentado",
+"Norte-sih_direta_2022","sem 2018","nó segmentado",
+"Norte-sih_direta_2022","sem 2019","nó segmentado",
+"Norte-sih_direta_2022","sem 2020","nó segmentado",
+"Norte-sih_direta_2022","sem 2021","nó segmentado",
+"Norte-sih_direta_2022","sem 2022","nó segmentado",
+"Norte-sih_direta_2022","sem 2023","nó segmentado",
+"Norte-sih_direta_2022","sem 2024","nó segmentado",
+"Norte-sih_direta_2022","sem 2020–2021","nó segmentado",

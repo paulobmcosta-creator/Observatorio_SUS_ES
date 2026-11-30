@@ -12,3 +12,4 @@ Há 25 cadeias tabulares com confronto desde as fontes oficiais reutilizado da v
 - [Catálogo dos 318 arquivos](../INDICE_318.md)
 
 O orquestrador em scripts/estudos/tcc_camila/v43 reutiliza os geradores históricos e valida as entradas por papel. As análises estatísticas permanecem exploratórias. Microdados, configurações pessoais, planilhas acadêmicas e registros de custódia individualizados têm acesso controlado.
+Os [controles públicos v4.3.2](controles_v4.3.2/README.md) expõem a prova por arquivo e os manifestos, com referência à auditoria em custódia.

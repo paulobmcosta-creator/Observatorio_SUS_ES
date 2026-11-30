@@ -4,8 +4,8 @@ Use Python 3.12 de 64 bits, Git, PowerShell no Windows e R. A execução Windows
 
 ~~~
 python -m venv ambiente
-python -m pip download --dest wheels -r requirements-windows.txt
-ambiente/Scripts/python.exe -m pip install --no-index --find-links wheels -r requirements-windows.txt
+python -m pip download --dest wheels -r scripts/estudos/tcc_camila/v43/requirements-windows.txt
+ambiente/Scripts/python.exe -m pip install --no-index --find-links wheels -r scripts/estudos/tcc_camila/v43/requirements-windows.txt
 ~~~
 
 No terceiro comando, use o Python do ambiente. Confirme previamente que as rodas e o interpretador são compatíveis. A auditoria registra as versões e os hashes das rodas efetivamente usadas. No Windows o R portátil recebe pasta de saída com caminho ASCII e localidade UTF-8. Os caminhos da custódia podem conter Unicode. Para os testes, defina OBS_RSCRIPT e use um diretório temporário ASCII. O teste de configuração R requer sha256sum.

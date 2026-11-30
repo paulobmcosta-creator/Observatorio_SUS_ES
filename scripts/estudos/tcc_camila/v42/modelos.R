@@ -1,6 +1,8 @@
 # Análises exploratórias do mandato v4.2 a partir de estratos certificados.
 args <- commandArgs(trailingOnly = TRUE)
-stopifnot(length(args) == 1L)
+stopifnot(length(args) %in% 1:2)
+kitagawa_v432 <- length(args) == 2L
+if (kitagawa_v432) stopifnot(args[[2]] == "--kitagawa-v432")
 base <- args[[1]]
 read_input <- function(n) read.csv(file.path(base,n), encoding="UTF-8", check.names=FALSE)
 save_table <- function(x,n) write.csv(x,file.path(base,n),row.names=FALSE,na="",fileEncoding="UTF-8")
@@ -117,7 +119,7 @@ for (k in names(kit_data)) {
   rx <- 1e5*x$eventos/x$habitantes;ry<-1e5*y$eventos/y$habitantes
   comp <- (py-px)*(rx+ry)/2;tar <- (ry-rx)*(px+py)/2
   delta <- sum(py*ry)-sum(px*rx);stopifnot(abs(sum(comp+tar)-delta)<1e-9)
-  for (j in seq_along(comp)) kitrows[[length(kitrows)+1L]] <- data.frame(id=k,ano1=years[1],ano2=years[2],idade=x$idade_inicio,comp=comp[j],taxa=tar[j])
+  for (j in seq_along(comp)) kitrows[[length(kitrows)+1L]] <- data.frame(id=k,ano1=years[1],ano2=years[2],idade=if (kitagawa_v432) x$idade_inicio[j] else x$idade_inicio,comp=comp[j],taxa=tar[j])
   res(paste0("KIT-",k),"Kitagawa",k,"diferença bruta de taxa por 100 mil; idade conhecida",delta,status="Descritivo")
   res(paste0("KIT-",k),"Kitagawa",k,"componente de composição por 100 mil",sum(comp),status="Descritivo")
   res(paste0("KIT-",k),"Kitagawa",k,"componente de taxas específicas por 100 mil",sum(tar),status="Descritivo")

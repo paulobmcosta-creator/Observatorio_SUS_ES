@@ -273,3 +273,9 @@ A coordenação incluiu os 318 resultados originais, com os 13 arquivos detalhad
 - **Validação**. Conferidos os 318 originais e regenerados os 295 produtos derivados em dois ambientes de execução Windows. A matriz de auditoria distingue identidade, equivalência e referências históricas.
 - **Decisão técnica**. Preservadas as regras de seleção, as bases de referência, os pesos censitários e a classificação territorial. Os roteiros v4.3 documentam a cadeia histórica e a futura atualização em edições distintas.
 - **Consequência metodológica**. A equivalência de versões não altera os limites do SIM 2024 nem a comparabilidade histórica de I50. As análises estatísticas v4.2 preservam o caráter exploratório. A portabilidade completa desde todas as fontes permanece por demonstrar. Consulte a [reprodução v4.3](v4.3/README.md).
+
+## 2026-11-30 — Integração pública v4.3.2
+
+- **Validação**. Os resultados experimentais agregados, diagnósticos, sensibilidades e contraprovas foram confrontados com a v4.2. O controle da v4.3 distingue as 25 cadeias desde fontes históricas, os 270 produtos a partir de agregados e as 23 referências conferidas.
+- **Correção técnica**. O detalhamento de Kitagawa passa a associar cada contribuição à sua idade quando se usa o parâmetro v4.3.2. Os valores estimados, os totais e as figuras foram preservados. O arquivo histórico permanece em custódia.
+- **Apresentação**. A família I02 descreve a integração cadastral e assistencial e conserva 46 produtos em quatro subfamílias. A edição mantém o caráter exploratório das análises e as deliberações acadêmicas registradas. Consulte o [índice público](INDICE_PUBLICACAO_CIENTIFICA.md).
