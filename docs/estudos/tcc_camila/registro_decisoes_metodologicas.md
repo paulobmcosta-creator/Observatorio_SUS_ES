@@ -267,3 +267,9 @@ A coordenação incluiu os 318 resultados originais, com os 13 arquivos detalhad
 - **Decisão técnica**. Conservam-se Censo 2022 como padrão principal, Censo 2010 em sensibilidade, faixa terminal 80+, estratificação por sexo e idade e as quatro regiões do PDR/ES 2024. A divergência documental do SIM 2024 e o mecanismo explicativo da ruptura de I50 seguem sob investigação.
 - **Consequência metodológica**. A experimentação estatística passa a ter procedimentos, pressupostos, diagnósticos e contraprova rastreáveis. Suas estimativas e a proposta de seleção acadêmica aguardam deliberação. AIH, óbito, capacidade cadastrada e quantidade de produção observada conservam unidades próprias.
 - **Incorporação ao manuscrito**. A revisão futura deve explicitar janelas de movimento e produção, os denominadores de fluxo e os comparadores territoriais. A definição da narrativa e das análises incorporadas permanece na etapa acadêmica. Consulte a [documentação v4.2](v4.2/README.md).
+
+## 2026-11-30 — Reprodução do acervo v4.3
+
+- **Validação**. Conferidos os 318 originais e regenerados os 295 produtos derivados em dois ambientes de execução Windows. A matriz de auditoria distingue identidade, equivalência e referências históricas.
+- **Decisão técnica**. Preservadas as regras de seleção, as bases de referência, os pesos censitários e a classificação territorial. Os roteiros v4.3 documentam a cadeia histórica e a futura atualização em edições distintas.
+- **Consequência metodológica**. A equivalência de versões não altera os limites do SIM 2024 nem a comparabilidade histórica de I50. As análises estatísticas v4.2 preservam o caráter exploratório. A portabilidade completa desde todas as fontes permanece por demonstrar. Consulte a [reprodução v4.3](v4.3/README.md).

@@ -25,3 +25,7 @@ A [organização v4.0 dos resultados](v4.0/README.md) vincula as tabelas, figura
 ## Consolidação científica e estatística v4.2
 
 A [edição v4.2](v4.2/README.md) documenta a revisão de vínculos e os métodos estatísticos avaliados. As análises adicionais permanecem exploratórias até deliberação acadêmica.
+
+## Reprodução do acervo v4.3
+
+A [documentação v4.3](v4.3/README.md) registra a regeneração dos produtos históricos, a equivalência das saídas e os procedimentos para uma execução independente.
