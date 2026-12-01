@@ -10,3 +10,7 @@
 | Procedimentos de preservação e acesso | [Custódia e recuperação](v4.3/PRESERVACAO_RECUPERACAO.md), [fontes e direitos](FONTES_E_DIREITOS.md), [risco de divulgação](NOTA_RISCO_DIVULGACAO.md) |
 
 A seleção acadêmica e a versão integral da matriz permanecem na custódia controlada. Os experimentos divulgados preservam resultados favoráveis e desfavoráveis e aguardam apreciação acadêmica. O relatório de auditoria privada conserva os inventários de arquivos, os logs e as decisões de publicação por componente.
+
+## Complementação hospitalar G3.1
+
+[AC1–AC6 e derivados AC5/AC6](../../../resultados_publicos/tcc_camila/complementacao_hospitalar_G3/README.md) · [Encerramento G3](G3_ENCERRAMENTO.md) · [Decisões consolidadas](G3_DECISOES_METODOLOGICAS.md).

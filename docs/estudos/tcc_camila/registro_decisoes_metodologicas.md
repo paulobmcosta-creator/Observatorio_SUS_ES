@@ -279,3 +279,7 @@ A coordenação incluiu os 318 resultados originais, com os 13 arquivos detalhad
 - **Validação**. Os resultados experimentais agregados, diagnósticos, sensibilidades e contraprovas foram confrontados com a v4.2. O controle da v4.3 distingue as 25 cadeias desde fontes históricas, os 270 produtos a partir de agregados e as 23 referências conferidas.
 - **Correção técnica**. O detalhamento de Kitagawa passa a associar cada contribuição à sua idade quando se usa o parâmetro v4.3.2. Os valores estimados, os totais e as figuras foram preservados. O arquivo histórico permanece em custódia.
 - **Apresentação**. A família I02 descreve a integração cadastral e assistencial e conserva 46 produtos em quatro subfamílias. A edição mantém o caráter exploratório das análises e as deliberações acadêmicas registradas. Consulte o [índice público](INDICE_PUBLICACAO_CIENTIFICA.md).
+
+## Complementação hospitalar G3 e consolidação G3.1 (01/12/2026)
+
+G3-A complementou o OE2 com AIHs principais por procedimento realizado e calendário de processamento. AC4-A, AC5-A e AC6-A sucedem a avaliação clínica inicial. As 19 deliberações e o escopo de cada sensibilidade constam no [extrato consolidado](G3_DECISOES_METODOLOGICAS.md). A G3.1 apresenta os produtos para revisão na proposta v4.4.0. A etapa editorial segue condicionada ao aceite.

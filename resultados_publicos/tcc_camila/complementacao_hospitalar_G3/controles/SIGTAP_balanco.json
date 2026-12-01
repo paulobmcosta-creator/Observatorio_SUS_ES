@@ -1,0 +1,39 @@
+{
+  "codigos": 60,
+  "combinacoes": 7920,
+  "competencias": 132,
+  "diferencas": 0,
+  "elegiveis": 7720,
+  "familias": {
+    "AC1": {
+      "codigos": 16,
+      "elegiveis": 1912,
+      "media": 3
+    },
+    "AC2": {
+      "codigos": 6,
+      "elegiveis": 792,
+      "media": 0
+    },
+    "AC3": {
+      "codigos": 4,
+      "elegiveis": 528,
+      "media": 0
+    },
+    "AC4": {
+      "codigos": 7,
+      "elegiveis": 924,
+      "media": 0
+    },
+    "AC5": {
+      "codigos": 19,
+      "elegiveis": 2508,
+      "media": 132
+    },
+    "AC6": {
+      "codigos": 14,
+      "elegiveis": 1848,
+      "media": 0
+    }
+  }
+}

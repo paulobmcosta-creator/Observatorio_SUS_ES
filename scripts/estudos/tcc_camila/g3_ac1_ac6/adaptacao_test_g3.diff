@@ -1,0 +1,20 @@
+--- G3/test_g3.py
++++ G31/test_g3.py
+@@ -1,7 +1,7 @@
+ """Fixtures artificiais exclusivamente para testar a lógica, não constituem dados do SUS."""
+ import unittest,tempfile,struct,csv,gzip,collections,json,sys,subprocess
+ from pathlib import Path
+-from gerar_catalogo import catalog,ROOT,MESES
++from gerar_catalogo import catalog,ROOT,MESES,INTERVALOS
+ from processar_rd import process_dbf,prepare_catalog,region,FIELDS,hashfile,process_file
+ from validar_sigtap_originais import read,records
+ from zipfile import ZipFile
+@@ -22,7 +22,7 @@
+   self.t=tempfile.TemporaryDirectory();self.dir=Path(self.t.name);self.cat,self.known=prepare_catalog(ROOT/'AC-BASE-01_preliminar.csv');self.pdr={r['municipio_cnes']:r['regiao'] for r in read(ROOT/'insumos/pdr_es_2024_derivado.csv')};self.base=dict(CNES='1234567',MUNIC_MOV='320320',MUNIC_RES='320016',DIAG_PRINC='Z000',DT_INTER='20231231',IDENT='1',ANO_CMPT='2024',MES_CMPT='01',PROC_REA='0406030014',N_AIH='1234567890123')
+  def tearDown(self):self.t.cleanup()
+  def test_catalog(self):
+-  r=catalog(ROOT/'insumos/intervalos_sigtap.csv.gz');self.assertEqual(len(r),7920);self.assertEqual(sum(x['elegivel_aih_principal'] for x in r),7720);self.assertEqual(self.cat['202401']['0406030014'],('AC1','AC2'));self.assertNotIn('0406010684',self.cat['202401']);self.assertNotIn('0406030162',self.cat['201401']);self.assertIn('0406030162',self.cat['202412'])
++  r=catalog(INTERVALOS);self.assertEqual(len(r),7920);self.assertEqual(sum(x['elegivel_aih_principal'] for x in r),7720);self.assertEqual(self.cat['202401']['0406030014'],('AC1','AC2'));self.assertNotIn('0406010684',self.cat['202401']);self.assertNotIn('0406030162',self.cat['201401']);self.assertIn('0406030162',self.cat['202412'])
+  def test_reader_overlap_no_cid_filter(self):
+   p=self.dir/'RDES2401.dbf';fixture(p,[(' ',self.base),(' ',dict(self.base,N_AIH='2222222222222',PROC_REA='0406010927',DIAG_PRINC='I250')),('*',self.base),(' ',dict(self.base,IDENT='5')),(' ',dict(self.base,PROC_REA='0406010684')),(' ',dict(self.base,N_AIH='3333333333333',PROC_REA='0406039999'))]);c,q,x=process_dbf(p,'202401','ES',self.cat['202401'],self.known['202401'],self.pdr);self.assertEqual(q['aih_uniao'],2);self.assertEqual(q['linhas_familia'],3);self.assertEqual(q['aih_fora_cid_circulatorio'],1);self.assertEqual(x['0406039999'],1);self.assertEqual(q['excluidos'],1);self.assertEqual(set(k[2] for k in c),{'AC1','AC2','AC3'});self.assertEqual({k[7] for k in c},{'Norte'})
+  def test_residency_outside(self):

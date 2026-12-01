@@ -1,0 +1,7 @@
+# Derivados AC5 e AC6
+
+Os recortes usam as listas e os registros principais da edição G3. A apresentação pública contém [catálogo AC-S01](AC-S01_catalogo_estratos.csv), [séries AC-S02](AC-S02_serie_estadual.csv), [fluxos AC-S03](AC-S03_fluxos_regionais.csv), [Norte AC-S04](AC-S04_destinos_Norte.csv), [OD anual AC-S05](AC-S05_OD_regional.csv), [fases da plastia AC-S06](AC-S06_fases_codigo_AC5.csv) e [OD acumulada AC-S07](AC-S07_OD_estratos_acumulada.csv). Os [42 controles](AC-QA_validacao_derivados.csv) foram repetidos sobre a edição integral em custódia.
+
+A série AC5 contém 3.016 AIHs na união. A exclusão do código 0406020302 preserva 2.734 e isola 282 AIHs (22 e 260 em suas duas fases). A sensibilidade administrativa de complexidade 3 reúne 2.295. No Norte, a lista integral é 37/217, a série sem o código é 37/124 e a sensibilidade de complexidade 3 é 0/160, em retenção por AIHs de residentes. AC6a reúne 1.479 e AC6b 3.805, somando as 5.284 da lista AC6. Os estratos compartilham AIHs com suas listas integrais. A validade de cada estrato está descrita no [extrato de decisões](../../../../docs/estudos/tcc_camila/G3_DECISOES_METODOLOGICAS.md).
+
+As tabelas de fluxo públicas usam escalas anual e acumulada. Consulte a [revisão de divulgação](../DIVULGACAO.md) para o recorte OD e o [roteiro de reprodução](../../../../scripts/estudos/tcc_camila/g3_ac1_ac6/README.md) para os produtos integrais em custódia.

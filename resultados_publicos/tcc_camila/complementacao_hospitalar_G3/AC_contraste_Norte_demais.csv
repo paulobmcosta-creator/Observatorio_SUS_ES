@@ -1,0 +1,177 @@
+ano_processamento,familia,territorio,aih_residentes,aih_localizadas
+2014,AC1,Norte,45,0
+2014,AC1,Central + Metropolitana + Sul,1904,1964
+2014,AC2,Norte,44,0
+2014,AC2,Central + Metropolitana + Sul,1894,1953
+2014,AC3,Norte,18,0
+2014,AC3,Central + Metropolitana + Sul,541,564
+2014,AC4,Norte,9,0
+2014,AC4,Central + Metropolitana + Sul,294,307
+2014,AC5,Norte,19,6
+2014,AC5,Central + Metropolitana + Sul,284,296
+2014,AC6,Norte,2,0
+2014,AC6,Central + Metropolitana + Sul,121,125
+2014,AC1_SEM_AC2,Norte,1,0
+2014,AC1_SEM_AC2,Central + Metropolitana + Sul,10,11
+2014,UNIAO_SEM_DUPLICACAO,Norte,93,6
+2014,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3144,3256
+2015,AC1,Norte,138,0
+2015,AC1,Central + Metropolitana + Sul,1853,2013
+2015,AC2,Norte,137,0
+2015,AC2,Central + Metropolitana + Sul,1838,1999
+2015,AC3,Norte,36,0
+2015,AC3,Central + Metropolitana + Sul,546,597
+2015,AC4,Norte,23,0
+2015,AC4,Central + Metropolitana + Sul,262,287
+2015,AC5,Norte,23,6
+2015,AC5,Central + Metropolitana + Sul,287,308
+2015,AC6,Norte,48,0
+2015,AC6,Central + Metropolitana + Sul,153,208
+2015,AC1_SEM_AC2,Norte,1,0
+2015,AC1_SEM_AC2,Central + Metropolitana + Sul,15,14
+2015,UNIAO_SEM_DUPLICACAO,Norte,268,6
+2015,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3101,3413
+2016,AC1,Norte,271,0
+2016,AC1,Central + Metropolitana + Sul,1945,2260
+2016,AC2,Norte,269,0
+2016,AC2,Central + Metropolitana + Sul,1941,2252
+2016,AC3,Norte,37,0
+2016,AC3,Central + Metropolitana + Sul,530,576
+2016,AC4,Norte,32,0
+2016,AC4,Central + Metropolitana + Sul,281,328
+2016,AC5,Norte,28,6
+2016,AC5,Central + Metropolitana + Sul,327,351
+2016,AC6,Norte,75,0
+2016,AC6,Central + Metropolitana + Sul,235,330
+2016,AC1_SEM_AC2,Norte,2,0
+2016,AC1_SEM_AC2,Central + Metropolitana + Sul,4,8
+2016,UNIAO_SEM_DUPLICACAO,Norte,443,6
+2016,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3318,3845
+2017,AC1,Norte,301,0
+2017,AC1,Central + Metropolitana + Sul,2017,2353
+2017,AC2,Norte,301,0
+2017,AC2,Central + Metropolitana + Sul,2013,2349
+2017,AC3,Norte,43,0
+2017,AC3,Central + Metropolitana + Sul,536,596
+2017,AC4,Norte,33,0
+2017,AC4,Central + Metropolitana + Sul,318,360
+2017,AC5,Norte,11,2
+2017,AC5,Central + Metropolitana + Sul,269,288
+2017,AC6,Norte,103,0
+2017,AC6,Central + Metropolitana + Sul,318,439
+2017,AC1_SEM_AC2,Norte,0,0
+2017,AC1_SEM_AC2,Central + Metropolitana + Sul,4,4
+2017,UNIAO_SEM_DUPLICACAO,Norte,491,2
+2017,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3458,4036
+2018,AC1,Norte,271,0
+2018,AC1,Central + Metropolitana + Sul,2067,2372
+2018,AC2,Norte,271,0
+2018,AC2,Central + Metropolitana + Sul,2060,2367
+2018,AC3,Norte,37,0
+2018,AC3,Central + Metropolitana + Sul,515,572
+2018,AC4,Norte,23,0
+2018,AC4,Central + Metropolitana + Sul,362,390
+2018,AC5,Norte,16,5
+2018,AC5,Central + Metropolitana + Sul,225,240
+2018,AC6,Norte,92,0
+2018,AC6,Central + Metropolitana + Sul,305,403
+2018,AC1_SEM_AC2,Norte,0,0
+2018,AC1_SEM_AC2,Central + Metropolitana + Sul,7,5
+2018,UNIAO_SEM_DUPLICACAO,Norte,439,5
+2018,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3474,3977
+2019,AC1,Norte,236,0
+2019,AC1,Central + Metropolitana + Sul,2352,2613
+2019,AC2,Norte,236,0
+2019,AC2,Central + Metropolitana + Sul,2350,2611
+2019,AC3,Norte,51,0
+2019,AC3,Central + Metropolitana + Sul,610,678
+2019,AC4,Norte,37,0
+2019,AC4,Central + Metropolitana + Sul,381,427
+2019,AC5,Norte,14,2
+2019,AC5,Central + Metropolitana + Sul,223,239
+2019,AC6,Norte,49,0
+2019,AC6,Central + Metropolitana + Sul,288,343
+2019,AC1_SEM_AC2,Norte,0,0
+2019,AC1_SEM_AC2,Central + Metropolitana + Sul,2,2
+2019,UNIAO_SEM_DUPLICACAO,Norte,387,2
+2019,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3854,4300
+2020,AC1,Norte,197,0
+2020,AC1,Central + Metropolitana + Sul,2228,2455
+2020,AC2,Norte,196,0
+2020,AC2,Central + Metropolitana + Sul,2225,2452
+2020,AC3,Norte,46,0
+2020,AC3,Central + Metropolitana + Sul,491,557
+2020,AC4,Norte,24,0
+2020,AC4,Central + Metropolitana + Sul,312,345
+2020,AC5,Norte,14,2
+2020,AC5,Central + Metropolitana + Sul,199,211
+2020,AC6,Norte,57,0
+2020,AC6,Central + Metropolitana + Sul,372,435
+2020,AC1_SEM_AC2,Norte,1,0
+2020,AC1_SEM_AC2,Central + Metropolitana + Sul,3,3
+2020,UNIAO_SEM_DUPLICACAO,Norte,338,2
+2020,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,3602,4003
+2021,AC1,Norte,300,0
+2021,AC1,Central + Metropolitana + Sul,2638,2966
+2021,AC2,Norte,299,0
+2021,AC2,Central + Metropolitana + Sul,2628,2955
+2021,AC3,Norte,62,0
+2021,AC3,Central + Metropolitana + Sul,568,650
+2021,AC4,Norte,41,0
+2021,AC4,Central + Metropolitana + Sul,411,457
+2021,AC5,Norte,21,4
+2021,AC5,Central + Metropolitana + Sul,199,219
+2021,AC6,Norte,142,0
+2021,AC6,Central + Metropolitana + Sul,627,792
+2021,AC1_SEM_AC2,Norte,1,0
+2021,AC1_SEM_AC2,Central + Metropolitana + Sul,10,11
+2021,UNIAO_SEM_DUPLICACAO,Norte,566,4
+2021,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,4443,5084
+2022,AC1,Norte,232,0
+2022,AC1,Central + Metropolitana + Sul,2883,3136
+2022,AC2,Norte,228,0
+2022,AC2,Central + Metropolitana + Sul,2869,3120
+2022,AC3,Norte,43,0
+2022,AC3,Central + Metropolitana + Sul,427,478
+2022,AC4,Norte,33,0
+2022,AC4,Central + Metropolitana + Sul,421,460
+2022,AC5,Norte,17,2
+2022,AC5,Central + Metropolitana + Sul,241,260
+2022,AC6,Norte,144,0
+2022,AC6,Central + Metropolitana + Sul,638,795
+2022,AC1_SEM_AC2,Norte,4,0
+2022,AC1_SEM_AC2,Central + Metropolitana + Sul,14,16
+2022,UNIAO_SEM_DUPLICACAO,Norte,469,2
+2022,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,4610,5129
+2023,AC1,Norte,254,0
+2023,AC1,Central + Metropolitana + Sul,2848,3132
+2023,AC2,Norte,252,0
+2023,AC2,Central + Metropolitana + Sul,2830,3113
+2023,AC3,Norte,73,0
+2023,AC3,Central + Metropolitana + Sul,461,547
+2023,AC4,Norte,59,0
+2023,AC4,Central + Metropolitana + Sul,464,539
+2023,AC5,Norte,29,3
+2023,AC5,Central + Metropolitana + Sul,242,272
+2023,AC6,Norte,142,0
+2023,AC6,Central + Metropolitana + Sul,629,786
+2023,AC1_SEM_AC2,Norte,2,0
+2023,AC1_SEM_AC2,Central + Metropolitana + Sul,18,19
+2023,UNIAO_SEM_DUPLICACAO,Norte,557,3
+2023,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,4644,5276
+2024,AC1,Norte,322,0
+2024,AC1,Central + Metropolitana + Sul,3109,3458
+2024,AC2,Norte,320,0
+2024,AC2,Central + Metropolitana + Sul,3067,3414
+2024,AC3,Norte,88,0
+2024,AC3,Central + Metropolitana + Sul,579,682
+2024,AC4,Norte,69,0
+2024,AC4,Central + Metropolitana + Sul,550,622
+2024,AC5,Norte,25,2
+2024,AC5,Central + Metropolitana + Sul,259,279
+2024,AC6,Norte,112,0
+2024,AC6,Central + Metropolitana + Sul,481,606
+2024,AC1_SEM_AC2,Norte,2,0
+2024,AC1_SEM_AC2,Central + Metropolitana + Sul,42,44
+2024,UNIAO_SEM_DUPLICACAO,Norte,616,2
+2024,UNIAO_SEM_DUPLICACAO,Central + Metropolitana + Sul,4978,5647

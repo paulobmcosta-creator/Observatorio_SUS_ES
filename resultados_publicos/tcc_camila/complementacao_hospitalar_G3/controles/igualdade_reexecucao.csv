@@ -1,0 +1,12 @@
+arquivo,linhas,igualdade_logica,diferencas_textuais_numericas,bytes_iguais
+AC-QA_validacao_derivados.csv,42,IGUAL,0,False
+AC-S01_catalogo_estratos.csv,11088,IGUAL,0,False
+AC-S02_serie_estadual.csv,1008,IGUAL,0,False
+AC-S03_fluxos_regionais.csv,4032,IGUAL,0,False
+AC-S04_destinos_Norte.csv,5040,IGUAL,0,False
+AC-S05_OD_regional.csv,1027,IGUAL,0,False
+AC-S06_fases_codigo_AC5.csv,2,IGUAL,0,False
+AC-S07_base_OD_estratos.csv,15399,IGUAL,0,False
+AC-F01_dados.csv,66,IGUAL,0,True
+AC-F02_dados.csv,48,IGUAL,0,True
+AC-F03_dados.csv,36,IGUAL,0,True

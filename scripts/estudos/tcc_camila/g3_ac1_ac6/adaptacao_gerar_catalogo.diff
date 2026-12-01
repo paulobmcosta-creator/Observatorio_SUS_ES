@@ -1,0 +1,19 @@
+--- G3/gerar_catalogo.py
++++ G31/gerar_catalogo.py
+@@ -2,6 +2,7 @@
+ from pathlib import Path
+ import csv, gzip, hashlib, collections
+ ROOT=Path(__file__).resolve().parent
++INTERVALOS=ROOT.parents[5]/'resultados_publicos/tcc_camila/arquivos_homologados/07_DOCUMENTACAO_METODOLOGICA/intervalos_sigtap.csv.gz'
+ MESES=[f'{y}{m:02d}' for y in range(2014,2025) for m in range(1,13)]
+ FIXOS={
+ 'AC2':'0406030014 0406030022 0406030030 0406030049 0406030065 0406030073',
+@@ -35,7 +36,7 @@
+  assert all(r['classe_origem']=='D' for r in expanded.values())
+  return [expanded[k] for k in sorted(expanded)]
+ def main():
+- rows=catalog(ROOT/'insumos/intervalos_sigtap.csv.gz');write(ROOT/'AC-BASE-01_preliminar.csv',rows)
++ rows=catalog(INTERVALOS);write(ROOT/'AC-BASE-01_preliminar.csv',rows)
+  bycode=collections.defaultdict(list)
+  for r in rows:bycode[r['codigo']].append(r)
+  summary=[]

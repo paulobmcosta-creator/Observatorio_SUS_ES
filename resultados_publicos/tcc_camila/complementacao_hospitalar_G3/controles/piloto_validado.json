@@ -1,0 +1,18 @@
+{
+  "cid_fora_ou_ignorado": 6,
+  "competencias": [
+    "201401",
+    "202004",
+    "202412"
+  ],
+  "contraprova": "leitor binário independente e seleção escalar no DBF oficial; descompressor pyreaddbc comum",
+  "controles_pareados": 972,
+  "diferencas": 0,
+  "municipios_invalidos_at": 0,
+  "municipios_invalidos_res": 0,
+  "particoes": 81,
+  "registros_lidos": 2849006,
+  "selecionados_brasil": 38153,
+  "timestamp": "2026-12-01T18:34:16-03:00",
+  "uniao": 959
+}
