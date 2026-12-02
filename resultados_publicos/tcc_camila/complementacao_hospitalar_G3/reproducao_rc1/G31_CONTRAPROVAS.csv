@@ -1,0 +1,7 @@
+metodo,chaves,diferencas,insumo_distinto,observacao
+"SQL nacional: AC-BASE-02 mês, família, código, CNES, município e UF atendimento",10967,0,projeção privada nacional classificada por SQL,Descompressão e projeção DBF primárias compartilhadas
+"SQL nacional: AC-BASE-03 mês, família, código, municípios, regiões e UFs OD",41180,0,projeção privada nacional classificada por SQL,Descompressão e projeção DBF primárias compartilhadas
+"SQL nacional: Contagens ou lacunas estruturais por código, mês e quatro perspectivas",7920,0,projeção privada nacional classificada por SQL,Descompressão e projeção DBF primárias compartilhadas
+"Leitor escalar, mesma conversão DBC",972,0,81 DBF oficiais,Python escalar por offset e leitor vetorial no original
+Derivados AC5/AC6,42,0,OD e outras margens reconstruídas,"Reagrupamento por código, tempo e território com pandas"
+Confronto por partição,3564,0,DBC reprocessado versus saídas certificadas em G3,"Regressão de 3 produtos e contadores por partição, não segundo leitor nacional"

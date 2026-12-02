@@ -1,0 +1,43 @@
+controle,chaves,resultado
+SHA256 ZIP,,IGUAL
+CRC ZIP,,IGUAL
+manifesto principal,168.0,IGUAL
+RD cobertura 27 x 132,3564.0,IGUAL
+RD hashes historicos e lidos (recibos),3564.0,IGUAL
+SIGTAP contraprova documentada,132.0,IGUAL
+piloto documentado,972.0,IGUAL
+SQL contraprova documentada,3.0,IGUAL
+RD totais dos recibos,3564.0,IGUAL
+catalogo mensal,7920.0,IGUAL
+particao de codigos,,IGUAL
+132 meses consecutivos,132.0,IGUAL
+AC5 elegibilidade integral,2508.0,IGUAL
+AC6 elegibilidade integral,1848.0,IGUAL
+chaves OD unicas,6682.0,IGUAL
+contagens positivas,,IGUAL
+universo ES e territórios conhecidos,,IGUAL
+AC5 OD versus codigo-mes 6 margens,792.0,IGUAL
+AC5_sem_0406020302 OD versus codigo-mes 6 margens,792.0,IGUAL
+AC5_0406020302 OD versus codigo-mes 6 margens,792.0,IGUAL
+AC5_complexidade_3 OD versus codigo-mes 6 margens,792.0,IGUAL
+AC6 OD versus codigo-mes 6 margens,792.0,IGUAL
+AC6a OD versus codigo-mes 6 margens,792.0,IGUAL
+AC6b OD versus codigo-mes 6 margens,792.0,IGUAL
+T01 original,132.0,IGUAL
+T04 original,968.0,IGUAL
+AC5 OD versus BASE-02 regional,528.0,IGUAL
+AC5_sem_0406020302 OD versus BASE-02 regional,528.0,IGUAL
+AC5_0406020302 OD versus BASE-02 regional,528.0,IGUAL
+AC5_complexidade_3 OD versus BASE-02 regional,528.0,IGUAL
+AC6 OD versus BASE-02 regional,528.0,IGUAL
+AC6a OD versus BASE-02 regional,528.0,IGUAL
+AC6b OD versus BASE-02 regional,528.0,IGUAL
+"AC5 reconciliacao estratos frequencia,periodo",864.0,IGUAL
+"AC6 reconciliacao estratos frequencia,periodo",864.0,IGUAL
+"AC5 reconciliacao estratos frequencia,periodo,regiao",6336.0,IGUAL
+"AC6 reconciliacao estratos frequencia,periodo,regiao",6336.0,IGUAL
+"AC5 reconciliacao estratos frequencia,periodo,destino",720.0,IGUAL
+"AC6 reconciliacao estratos frequencia,periodo,destino",720.0,IGUAL
+totais homologados AC5/AC6,7.0,IGUAL
+AC4 codigo zero,132.0,IGUAL
+fases AC5,2.0,IGUAL

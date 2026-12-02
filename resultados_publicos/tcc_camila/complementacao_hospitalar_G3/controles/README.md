@@ -1,0 +1,6 @@
+# Controles da complementação hospitalar
+
+- [Recibos de cobertura RD](RD_cobertura_recibos.csv) projetam chaves de competência/UF e hashes de arquivos oficiais, preservando a concordância dos originais e as contagens de registros e IDENT=1. O total nacional de elegíveis é 1.716.550.
+- [SIGTAP](SIGTAP_contraprova.csv) confronta 132 edições com a base mensal. [Balanço](SIGTAP_balanco.json) e [divergências](SIGTAP_divergencias.csv) documentam 7.920 combinações e 7.720 elegíveis.
+- [Piloto](piloto_validado.json) documenta 81 partições e 972 comparações de dois leitores DBF, com descompressor compartilhado. [Contraprova SQL](RD_contraprova_SQL.csv) reúne 10.967, 41.180 e 7.920 chaves sobre projeções intermediárias. [Duplicidades](RD_duplicidades.json) apresenta somente os totais do controle de autorizações.
+- [Validação final](validacao_final.csv) reúne os confrontos técnicos da edição integral. A reexecução G3.1 dos 42 controles está em [derivados](../derivados/AC-QA_validacao_derivados.csv).

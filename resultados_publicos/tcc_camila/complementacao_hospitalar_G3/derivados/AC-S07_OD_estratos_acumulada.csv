@@ -1,0 +1,105 @@
+estrato,regiao_res,regiao_at,aih
+AC5,Central,Central,228
+AC5,Central,Metropolitana,31
+AC5,Central,Outra UF,1
+AC5,Metropolitana,Central,42
+AC5,Metropolitana,Metropolitana,1686
+AC5,Metropolitana,Outra UF,7
+AC5,Metropolitana,Sul,2
+AC5,Norte,Central,128
+AC5,Norte,Metropolitana,51
+AC5,Norte,Norte,37
+AC5,Norte,Outra UF,1
+AC5,Outra UF,Central,25
+AC5,Outra UF,Metropolitana,13
+AC5,Outra UF,Norte,3
+AC5,Outra UF,Sul,3
+AC5,Sul,Central,2
+AC5,Sul,Metropolitana,309
+AC5,Sul,Outra UF,4
+AC5,Sul,Sul,443
+AC5_0406020302,Central,Central,115
+AC5_0406020302,Central,Metropolitana,2
+AC5_0406020302,Metropolitana,Central,19
+AC5_0406020302,Metropolitana,Metropolitana,16
+AC5_0406020302,Norte,Central,92
+AC5_0406020302,Norte,Metropolitana,1
+AC5_0406020302,Outra UF,Central,16
+AC5_0406020302,Sul,Central,2
+AC5_0406020302,Sul,Metropolitana,4
+AC5_0406020302,Sul,Outra UF,1
+AC5_0406020302,Sul,Sul,14
+AC5_complexidade_3,Central,Central,192
+AC5_complexidade_3,Central,Metropolitana,25
+AC5_complexidade_3,Central,Outra UF,1
+AC5_complexidade_3,Metropolitana,Central,37
+AC5_complexidade_3,Metropolitana,Metropolitana,1283
+AC5_complexidade_3,Metropolitana,Outra UF,5
+AC5_complexidade_3,Metropolitana,Sul,1
+AC5_complexidade_3,Norte,Central,115
+AC5_complexidade_3,Norte,Metropolitana,45
+AC5_complexidade_3,Outra UF,Central,21
+AC5_complexidade_3,Outra UF,Metropolitana,11
+AC5_complexidade_3,Outra UF,Sul,1
+AC5_complexidade_3,Sul,Central,2
+AC5_complexidade_3,Sul,Metropolitana,273
+AC5_complexidade_3,Sul,Outra UF,2
+AC5_complexidade_3,Sul,Sul,281
+AC5_sem_0406020302,Central,Central,113
+AC5_sem_0406020302,Central,Metropolitana,29
+AC5_sem_0406020302,Central,Outra UF,1
+AC5_sem_0406020302,Metropolitana,Central,23
+AC5_sem_0406020302,Metropolitana,Metropolitana,1670
+AC5_sem_0406020302,Metropolitana,Outra UF,7
+AC5_sem_0406020302,Metropolitana,Sul,2
+AC5_sem_0406020302,Norte,Central,36
+AC5_sem_0406020302,Norte,Metropolitana,50
+AC5_sem_0406020302,Norte,Norte,37
+AC5_sem_0406020302,Norte,Outra UF,1
+AC5_sem_0406020302,Outra UF,Central,9
+AC5_sem_0406020302,Outra UF,Metropolitana,13
+AC5_sem_0406020302,Outra UF,Norte,3
+AC5_sem_0406020302,Outra UF,Sul,3
+AC5_sem_0406020302,Sul,Metropolitana,305
+AC5_sem_0406020302,Sul,Outra UF,3
+AC5_sem_0406020302,Sul,Sul,429
+AC6,Central,Central,978
+AC6,Central,Metropolitana,74
+AC6,Central,Outra UF,3
+AC6,Metropolitana,Central,257
+AC6,Metropolitana,Metropolitana,2489
+AC6,Metropolitana,Outra UF,10
+AC6,Norte,Central,906
+AC6,Norte,Metropolitana,60
+AC6,Outra UF,Central,118
+AC6,Outra UF,Metropolitana,33
+AC6,Sul,Central,54
+AC6,Sul,Metropolitana,282
+AC6,Sul,Outra UF,9
+AC6,Sul,Sul,11
+AC6a,Central,Central,131
+AC6a,Central,Metropolitana,42
+AC6a,Central,Outra UF,3
+AC6a,Metropolitana,Central,30
+AC6a,Metropolitana,Metropolitana,1001
+AC6a,Metropolitana,Outra UF,1
+AC6a,Norte,Central,83
+AC6a,Norte,Metropolitana,25
+AC6a,Outra UF,Central,10
+AC6a,Outra UF,Metropolitana,15
+AC6a,Sul,Central,5
+AC6a,Sul,Metropolitana,119
+AC6a,Sul,Outra UF,3
+AC6a,Sul,Sul,11
+AC6b,Central,Central,847
+AC6b,Central,Metropolitana,32
+AC6b,Metropolitana,Central,227
+AC6b,Metropolitana,Metropolitana,1488
+AC6b,Metropolitana,Outra UF,9
+AC6b,Norte,Central,823
+AC6b,Norte,Metropolitana,35
+AC6b,Outra UF,Central,108
+AC6b,Outra UF,Metropolitana,18
+AC6b,Sul,Central,49
+AC6b,Sul,Metropolitana,163
+AC6b,Sul,Outra UF,6

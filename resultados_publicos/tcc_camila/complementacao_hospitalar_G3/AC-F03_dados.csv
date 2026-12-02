@@ -1,0 +1,37 @@
+familia,destino,aih,den_residentes_norte,pct
+AC1,Norte,0,2567,0.0
+AC1,Central,2426,2567,94.507207
+AC1,Metropolitana,130,2567,5.064277
+AC1,Sul,1,2567,0.038956
+AC1,Outra UF,10,2567,0.38956
+AC1,ES sem região,0,2567,0.0
+AC2,Norte,0,2553,0.0
+AC2,Central,2418,2553,94.712103
+AC2,Metropolitana,128,2553,5.013709
+AC2,Sul,0,2553,0.0
+AC2,Outra UF,7,2553,0.274187
+AC2,ES sem região,0,2553,0.0
+AC3,Norte,0,534,0.0
+AC3,Central,458,534,85.76779
+AC3,Metropolitana,73,534,13.670412
+AC3,Sul,2,534,0.374532
+AC3,Outra UF,1,534,0.187266
+AC3,ES sem região,0,534,0.0
+AC4,Norte,0,383,0.0
+AC4,Central,323,383,84.334204
+AC4,Metropolitana,52,383,13.577023
+AC4,Sul,0,383,0.0
+AC4,Outra UF,8,383,2.088773
+AC4,ES sem região,0,383,0.0
+AC5,Norte,37,217,17.050691
+AC5,Central,128,217,58.986175
+AC5,Metropolitana,51,217,23.502304
+AC5,Sul,0,217,0.0
+AC5,Outra UF,1,217,0.460829
+AC5,ES sem região,0,217,0.0
+AC6,Norte,0,966,0.0
+AC6,Central,906,966,93.78882
+AC6,Metropolitana,60,966,6.21118
+AC6,Sul,0,966,0.0
+AC6,Outra UF,0,966,0.0
+AC6,ES sem região,0,966,0.0

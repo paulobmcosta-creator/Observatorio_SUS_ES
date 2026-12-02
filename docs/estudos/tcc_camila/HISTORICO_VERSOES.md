@@ -18,3 +18,7 @@ Avaliação conjunta de divulgação, matriz de direitos, três pilotos delimita
 ## Candidata v3.5.1
 
 Integração local dos 318 arquivos científicos com a documentação do estudo na branch da PR 83. O catálogo inclui os 13 arquivos detalhados em suas edições originais. O índice permite consultar as representações adicionais. A citação da versão de revisão usa 3.5.1-preview.
+
+## Proposta v4.4.0 para revisão
+
+G3 completou o OE2 para AIH principal por procedimento realizado. AC4-A homologou a leitura dos sete códigos. AC5-A manteve a lista e explicitou as sensibilidades. AC6-A manteve a lista e homologou os estratos AC6a e AC6b. G3.1 reuniu os produtos, os controles e as instruções de reprodução em uma proposta dependente da revisão da PR 83. [Encerramento e evidências](G3_ENCERRAMENTO.md).

@@ -1,0 +1,15 @@
+--- G3/rd_g3.py
++++ G31/rd_g3.py
+@@ -121,10 +121,10 @@
+     js(stage/'recibo.json',receipt);os.replace(stage,dest);return m,u,True
+ def run():
+     parser=argparse.ArgumentParser();parser.add_argument('modo',choices=['piloto','nacional']);parser.add_argument('--workers',type=int,default=3);args=parser.parse_args()
+-    ids={str(k.relative_to(ROOT)).replace('\\','/'):sha(k) for k in [PROD/'AC-BASE-01_catalogo_mensal.csv.gz',QA/'SIGTAP_dominio_integral.csv.gz',QA/'dominio_municipal.csv',QA/'residuais_oficiais.csv',PDR,REP/'rd_g3.py',REP/'comum.py',CP/'processar_rd.py',REP/'independente.py']}
++    ids={k.name:sha(k) for k in [PROD/'AC-BASE-01_catalogo_mensal.csv.gz',QA/'SIGTAP_dominio_integral.csv.gz',QA/'dominio_municipal.csv',QA/'residuais_oficiais.csv',PDR,REP/'rd_g3.py',REP/'comum.py',CP/'processar_rd.py',REP/'independente.py']}
+     if (QA/'identidade.json').exists():assert obj(QA/'identidade.json')==ids,'Conjunto de insumos mudou; use nova área'
+     else:js(QA/'identidade.json',ids)
+-    if args.modo=='nacional':assert obj(QA/'piloto_validado.json')['particoes']==81 and (ROOT/'checkpoints/AC1_AC6_G3_CHECKPOINT_04.zip').is_file()
++    if args.modo=='nacional':assert obj(QA/'piloto_validado.json')['particoes']==81
+     inventory=read(QA/'inventario_rd.csv'); rows=[r for r in inventory if args.modo=='nacional' or r['competencia'] in PILOT]
+     rows.sort(key=lambda r:(r['competencia'],r['uf']));counts=Counter();new=0
+     with ProcessPoolExecutor(args.workers,initializer=init) as pool:
