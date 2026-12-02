@@ -1,0 +1,100 @@
+{
+  "chaves_mensais_regiao_familia": 2239,
+  "com_prestador_unico": 919,
+  "celulas_mensais_com_uma_aih_e_prestador_unico": 95,
+  "chaves_ano_codigo_com_uma_regiao": 184,
+  "cruzamentos_publicos": [
+    {
+      "fonte": "arquivos_homologados/01_BASES_E_INDICADORES/internacoes/B08.csv",
+      "colunas": [
+        "ano",
+        "mes",
+        "competencia",
+        "AC",
+        "AL",
+        "AM",
+        "AP",
+        "BA",
+        "CE",
+        "DF",
+        "ES",
+        "GO",
+        "MA",
+        "MG",
+        "MS",
+        "MT",
+        "PA",
+        "PB",
+        "PE",
+        "PI",
+        "PR",
+        "RJ",
+        "RN",
+        "RO",
+        "RR",
+        "RS",
+        "SC",
+        "SE",
+        "SP",
+        "TO",
+        "ufs_validadas"
+      ]
+    },
+    {
+      "fonte": "arquivos_homologados/02_TABELAS/fluxos/T28.csv.gz",
+      "colunas": [
+        "ano",
+        "municipio_res",
+        "regiao_res",
+        "uf_atendimento",
+        "municipio_at",
+        "regiao_at",
+        "aih"
+      ]
+    },
+    {
+      "fonte": "arquivos_homologados/09_COMPLEMENTO_v34/INTEGRACAO/B_cadastro_hospitalar.csv.gz",
+      "colunas": [
+        "mes",
+        "cnes",
+        "municipio",
+        "regiao",
+        "cadastrado",
+        "VINC_SUS",
+        "estrutura_hosp",
+        "habilitacao",
+        "aih",
+        "tem_sih"
+      ]
+    },
+    {
+      "fonte": "arquivos_homologados/09_COMPLEMENTO_v34/INTEGRACAO/C_cadastro_producao_integrada.csv.gz",
+      "colunas": [
+        "mes",
+        "cnes",
+        "municipio",
+        "cadastrado",
+        "VINC_SUS",
+        "TP_UNID",
+        "NAT_JUR",
+        "TPGESTAO",
+        "ATENDAMB",
+        "ATENDHOS",
+        "recurso_especifico",
+        "estrutura_hosp",
+        "servico",
+        "habilitacao",
+        "aprovadas",
+        "apresentadas",
+        "contextuais",
+        "aih",
+        "tem_pa",
+        "tem_sih",
+        "situacao",
+        "conflito_territorial",
+        "regiao"
+      ]
+    }
+  ],
+  "decisao": "Não publicar simultaneamente mês regional por família e mês estadual por código. A combinação aumenta a localização de procedimentos em regiões com um prestador. Preservar BASE-02 região-ano-complexidade e publicar mês estadual exclusivamente de união por código/estrato. Nenhum limiar automático."
+}

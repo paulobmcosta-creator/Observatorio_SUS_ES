@@ -1,0 +1,21 @@
+{
+  "resultado": "DOMINIOS_IDENTICOS_EM_BYTES",
+  "proveniencia": {
+    "sistema": "TAB_CNES",
+    "uf": "",
+    "competencia": "",
+    "arquivo": "TAB_CNES.zip",
+    "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/CNES/200508_/Auxiliar/TAB_CNES.zip",
+    "bytes": 128279014,
+    "sha256": "41dc14876c30af3fddae1d8d6ba896c0e0a61a3b9d6e70300b97953d663fd6e1",
+    "registros": "",
+    "ativos": "",
+    "excluidos": "",
+    "sha256_historico": "11c8876331f4255efa18a12daaee7ed3183db71376e57b8dc9de13196fb9b559",
+    "membro_sha256": "ce4255a011acf3e1ac899bc06c3b3f543f9bd7675974aeb228b655ca7ef4ccbb"
+  },
+  "saidas": {
+    "dominio_municipal.csv": "6b0e022e27d54e3cccd5fb47089fd8adf49d078a8c6be9a9df391b5ea6e59734",
+    "residuais_oficiais.csv": "e41f253d315f8e1c7574d7b19fc97f12d4c3a258887b5251921dd63f772ae682"
+  }
+}

@@ -1,17 +1,43 @@
 from pathlib import Path
-import sys, zipfile, hashlib, io, json
+import csv, sys, zipfile, hashlib, io, json
 import pandas as pd
 import numpy as np
 Z=Path(sys.argv[1]); O=Path(sys.argv[2]); O.mkdir(parents=True,exist_ok=True)
-z=zipfile.ZipFile(Z); expected='1c4ef8c12e4334494ca8413436d7e54f369eaeddb2637b6a1314569c614a5450'
+reconstruido=Z.is_dir()
+class LeitorReconstruido:
+    """Lê intermediários locais produzidos por reconstruir_fontes.py."""
+    def read(self,n):return (Z/n).read_bytes()
+z=LeitorReconstruido() if reconstruido else zipfile.ZipFile(Z)
+expected='1c4ef8c12e4334494ca8413436d7e54f369eaeddb2637b6a1314569c614a5450'
 checks=[]
 def check(name,condition,n=None):
     checks.append({'controle':name,'chaves':n,'resultado':'IGUAL' if condition else 'DIVERGENCIA'}); assert condition,name
 def read(n):return pd.read_csv(io.BytesIO(z.read(n)),compression='gzip' if n.endswith('.gz') else None,dtype=str,keep_default_na=False)
-def save(df,n):df.to_csv(O/n,index=False,encoding='utf-8')
+def save(df,n):df.to_csv(O/n,index=False,encoding='utf-8',lineterminator='\n')
 def h(b):return hashlib.sha256(b).hexdigest()
-check('SHA256 ZIP',h(Z.read_bytes())==expected);check('CRC ZIP',z.testzip() is None)
-m=read('MANIFESTO_SHA256.csv');check('manifesto principal',all(len(z.read(r.arquivo))==int(r.bytes) and h(z.read(r.arquivo))==r.sha256 for r in m.itertuples()),len(m))
+if reconstruido:
+    from reconstruir_fontes import digest
+    sealed=['AC-QA/RD_cobertura_recibos.csv','AC-QA/SIGTAP_contraprova.csv',
+            'AC-QA/piloto_validado.json','AC-QA/RD_contraprova_SQL.csv',
+            'produtos/AC-BASE-01_catalogo_mensal.csv.gz','produtos/AC-BASE-02_localizacao_mensal.csv.gz',
+            'produtos/AC-BASE-03_origem_destino.csv.gz','produtos/AC_codigos_por_competencia.csv',
+            'produtos/AC-T01_serie_estadual.csv','produtos/AC-T04_retencao_evasao_atracao.csv']
+    check('insumos da reconstrução presentes',all((Z/n).is_file() for n in sealed),len(sealed))
+    identidade=json.loads((Z/'AC-QA/identidade.json').read_text(encoding='utf8'))
+    bases=['produtos/AC-BASE-01_catalogo_mensal.csv.gz','AC-QA/SIGTAP_dominio_integral.csv.gz',
+           'AC-QA/dominio_municipal.csv','AC-QA/residuais_oficiais.csv']
+    check('identidade de entradas usada na leitura RD',all(identidade[Path(n).name]==digest(Z/n) for n in bases),len(bases))
+    actual=[(n,(Z/n).stat().st_size,digest(Z/n)) for n in sealed]
+    with (O/'PROVENIENCIA_RECONSTRUCAO.csv').open('w',encoding='utf8',newline='') as f:
+        writer=csv.writer(f,lineterminator='\n')
+        writer.writerow(['arquivo','bytes','sha256'])
+        writer.writerows(actual)
+    check('manifesto da reconstrução',all((Z/n).stat().st_size==b and digest(Z/n)==h for n,b,h in actual),len(actual))
+else:
+    check('SHA256 ZIP',h(Z.read_bytes())==expected)
+    check('CRC ZIP',z.testzip() is None)
+    m=read('MANIFESTO_SHA256.csv')
+    check('manifesto principal',all(len(z.read(r.arquivo))==int(r.bytes) and h(z.read(r.arquivo))==r.sha256 for r in m.itertuples()),len(m))
 # coverage verification from supplied receipts (not independent raw-file audit)
 cover=read('AC-QA/RD_cobertura_recibos.csv')
 check('RD cobertura 27 x 132',len(cover)==3564 and cover.uf.nunique()==27 and cover.competencia.nunique()==132 and not cover.duplicated(['uf','competencia']).any() and cover.groupby('competencia').uf.nunique().eq(27).all(),len(cover))

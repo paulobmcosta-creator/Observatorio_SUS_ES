@@ -83,7 +83,8 @@ class ComplementacaoHospitalar(unittest.TestCase):
 
     def test_agregacao_e_manifesto(self):
         manifests=read('MANIFESTO_SHA256.csv')
-        actual = {p.relative_to(DATA).as_posix() for p in DATA.rglob('*') if p.is_file()}
+        actual = {p.relative_to(DATA).as_posix() for p in DATA.rglob('*')
+                  if p.is_file() and p.relative_to(DATA).parts[0]!='reproducao_rc1'}
         self.assertEqual(actual, {r['arquivo'] for r in manifests}|{'MANIFESTO_SHA256.csv'})
         for r in manifests:
             data=(DATA/r['arquivo']).read_bytes()

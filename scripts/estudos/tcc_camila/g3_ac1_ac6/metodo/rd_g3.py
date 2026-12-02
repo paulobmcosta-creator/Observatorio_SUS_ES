@@ -120,12 +120,13 @@ def worker(task):
     receipt=dict(uf=u,competencia=m,origem=r['sha256'],identidade=identity,layout_sha256=sign,layout=layout,controles=qa,contraprova_piloto=proof,saidas={f.name:sha(f) for f in stage.iterdir()},fim=iso_now())
     js(stage/'recibo.json',receipt);os.replace(stage,dest);return m,u,True
 def run():
-    parser=argparse.ArgumentParser();parser.add_argument('modo',choices=['piloto','nacional']);parser.add_argument('--workers',type=int,default=3);args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('modo',choices=['piloto','nacional']);parser.add_argument('--workers',type=int,default=3);parser.add_argument('--ano',choices=[str(y) for y in range(2014,2025)]);args=parser.parse_args()
     ids={k.name:sha(k) for k in [PROD/'AC-BASE-01_catalogo_mensal.csv.gz',QA/'SIGTAP_dominio_integral.csv.gz',QA/'dominio_municipal.csv',QA/'residuais_oficiais.csv',PDR,REP/'rd_g3.py',REP/'comum.py',CP/'processar_rd.py',REP/'independente.py']}
     if (QA/'identidade.json').exists():assert obj(QA/'identidade.json')==ids,'Conjunto de insumos mudou; use nova área'
     else:js(QA/'identidade.json',ids)
     if args.modo=='nacional':assert obj(QA/'piloto_validado.json')['particoes']==81
     inventory=read(QA/'inventario_rd.csv'); rows=[r for r in inventory if args.modo=='nacional' or r['competencia'] in PILOT]
+    rows=[r for r in rows if not args.ano or r['competencia'].startswith(args.ano)]
     rows.sort(key=lambda r:(r['competencia'],r['uf']));counts=Counter();new=0
     with ProcessPoolExecutor(args.workers,initializer=init) as pool:
         for m,u,did in pool.map(worker,[(r,args.modo) for r in rows],chunksize=1):

@@ -14,3 +14,7 @@ A seleção acadêmica e a versão integral da matriz permanecem na custódia co
 ## Complementação hospitalar G3.1
 
 [AC1–AC6 e derivados AC5/AC6](../../../resultados_publicos/tcc_camila/complementacao_hospitalar_G3/README.md) · [Encerramento G3](G3_ENCERRAMENTO.md) · [Decisões consolidadas](G3_DECISOES_METODOLOGICAS.md).
+
+## Candidata v4.4.0-rc.1
+
+[Reconstrução oficial, fontes e novos recortes de divulgação](../../../resultados_publicos/tcc_camila/complementacao_hospitalar_G3/reproducao_rc1/README.md) · [Deliberações de saneamento G3.1](G31_DELIBERACOES_C.md).
